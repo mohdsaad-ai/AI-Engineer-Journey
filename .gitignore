@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore generic practice files
+Pandas_1.py
+Pandas_2.py
+Pandas_3.py
+Pandas_4.py
+Revision_test.py
+Practice_1.py
+Practice_2.py
+Practice_3.py
+Practice_4.py
+
+Numpy.py
+Numpy_2.py
+Numpy_3.py
+Numpy_4.py
+Short_practice.py
+
+Matplotlib_1.py
+Matplotlib_2.py
+Matplotlib_3.py
+Practice_1.py
+Practice_2.py
+Practice_3.py
+
+
+
+# Ignore your old Python folders (Replace with your exact folder name if different)
+Python
+Statistics of AI
+Git & GitHub
+Capture.png
