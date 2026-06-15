@@ -23,21 +23,21 @@ Welcome to my portfolio! This repository serves as a live tracker for my journey
 ## 🛠️ Portfolio Directory & Tech Stack
 
 ### 📂 1. Data Engineering & Analysis (Pandas)
-* **`student_performance_dataframe.py`**: Basic DataFrame architecture and summary statistics.
-* **`pandas_student_data_analysis.py`**: Structured data exploration and basic metrics.
-* **`student_data_cleaning_and_preprocessing.py`**: Handling missing values (`NaN`) through mean imputation and deduplication.
-* **`employee_salary_categorical_aggregation.py`**: Categorical grouping and advanced summary calculations using `.agg()`.
+* **`pandas_boolean_indexing_and_sorting.py`**: Basic DataFrame architecture and summary statistics.
+* **`pandas_groupby_and_advanced_aggregation.py`**: Structured data exploration and basic metrics.
+* **`pandas_student_data_analysis.py`**: Handling missing values (`NaN`) through mean imputation and deduplication.
+* **`student_data_cleaning_and_preprocessing.py`**: Categorical grouping and advanced summary calculations using `.agg()`.
 
 ### 📂 2. Numerical Computing & Vector Mathematics (NumPy)
-* **`student_marks_matrix_manipulation.py`**: Multidimensional array tracking and axis-based matrix aggregations.
-* **`store_sales_matrix_filtering.py`**: Vectorized boolean masking and index scanning for high-value records.
-* **`employee_performance_vector_analysis.py`**: Multi-layered statistical evaluations across calculated tracking vectors.
-* **`synthetic_scores_matrix_simulation.py`**: Stochastic dataset generation using explicit structural dimension tuples.
+* **`numpy_multidimensional_simulation_and_metrics.py`**: Multidimensional array tracking and axis-based matrix aggregations.
+* **`quarterly_ratings_statistical_evaluation.py`**: Vectorized boolean masking and index scanning for high-value records.
+* **`store_sales_matrix_filtering.py`**: Multi-layered statistical evaluations across calculated tracking vectors.
+* **`student_marks_matrix_manipulation.py`**: Stochastic dataset generation using explicit structural dimension tuples.
 
 ### 📂 3. Exploratory Data Visualization (Matplotlib)
 * **`monthly_sales_trend_visualization.py`**: Synchronized linear trend graphs and categorical distribution bar plots.
-* **`yearly_sales_comparative_time_series.py`**: Custom styled multi-variable historical comparisons with visual legend arrays.
-* **`multi_panel_sales_analytics_dashboard.py`**: Coordinated multi-panel visual grid dashboards using `plt.subplot()`.
+* **`exploratory_data_analysis_visual_grid.py`**: Custom styled multi-variable historical comparisons with visual legend arrays.
+* **`sales_performance_historical_comparison.py`**: Coordinated multi-panel visual grid dashboards using `plt.subplot()`.
 
 ---
 
